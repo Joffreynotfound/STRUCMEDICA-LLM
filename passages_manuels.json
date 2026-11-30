@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "description": "Passages choisis à la main pour la série A du benchmark (contexte manuel, sans recherche).",
+    "source_rapport": "rapport_grand_chambery_GINGER-CEBTP_2014.pdf",
+    "jeu_de_questions": "Jeu de questions v1 (Q01 à Q07 avec réponse, Q16 à Q18 sans réponse)",
+    "consigne": "Remplacer chaque texte 'À COLLER' par le passage du rapport. Pour Q16 à Q18, le passage ne doit PAS contenir la réponse : vérifier que la page IV ne parle ni de résistance du béton, ni de coût, ni de carbonatation, sinon choisir une autre page.",
+    "pages": "Les pages sont en chiffres romains : toujours du texte, jamais un nombre."
+  },
+  "passages": {
+    "p-IV": {
+      "chunk_id": "p-IV",
+      "source": "rapport_grand_chambery_GINGER-CEBTP_2014.pdf",
+      "page": "IV",
+      "section": "Fiche signalétique",
+      "type": "texte",
+      "texte": "À COLLER : texte du passage, copié depuis le rapport (page IV). Garder l'essentiel, environ 150 à 400 mots."
+    },
+    "p-VIII": {
+      "chunk_id": "p-VIII",
+      "source": "rapport_grand_chambery_GINGER-CEBTP_2014.pdf",
+      "page": "VIII",
+      "section": "Synthèse et recommandations",
+      "type": "texte",
+      "texte": "À COLLER : texte du passage, copié depuis le rapport (page VIII). Garder l'essentiel, environ 150 à 400 mots."
+    },
+    "p-XV": {
+      "chunk_id": "p-XV",
+      "source": "rapport_grand_chambery_GINGER-CEBTP_2014.pdf",
+      "page": "XV",
+      "section": "Tableau des constatations, culée C0",
+      "type": "texte",
+      "texte": "À COLLER : texte du passage, copié depuis le rapport (page XV). Garder l'essentiel, environ 150 à 400 mots."
+    },
+    "p-XVI": {
+      "chunk_id": "p-XVI",
+      "source": "rapport_grand_chambery_GINGER-CEBTP_2014.pdf",
+      "page": "XVI",
+      "section": "Tableau des constatations, pile P1 et culée C2",
+      "type": "texte",
+      "texte": "À COLLER : texte du passage, copié depuis le rapport (page XVI). Garder l'essentiel, environ 150 à 400 mots."
+    }
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "categorie": "Information",
+      "question": "Quel est le type d'ouvrage et en quelle année a-t-il été construit ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "IV",
+      "reponse_attendue": "Dalle nervée à voussoirs préfabriqués, tablier béton, construit en 1976."
+    },
+    {
+      "id": "Q02",
+      "categorie": "Information",
+      "question": "Quelle est la longueur de l'ouvrage et combien de travées compte-t-il ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "IV",
+      "reponse_attendue": "50,95 m (23,02 m + 27,93 m), 2 travées."
+    },
+    {
+      "id": "Q03",
+      "categorie": "Information",
+      "question": "Quelle note IQOA a été attribuée lors de cette inspection, et quelle était la précédente ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-VIII",
+        "p-IV"
+      ],
+      "page_attendue": "VIII ; IV",
+      "reponse_attendue": "2E-S ; précédemment 2."
+    },
+    {
+      "id": "Q04",
+      "categorie": "Information",
+      "question": "À quelles dates l'intrados et l'extrados ont-ils été inspectés ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "IV",
+      "reponse_attendue": "Intrados : 5 et 8 août et 24 septembre 2014. Extrados : 17 novembre 2014."
+    },
+    {
+      "id": "Q05",
+      "categorie": "Information",
+      "question": "Quelle est l'ouverture des fissures relevées en tête des fûts de la pile P1 ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-XVI"
+      ],
+      "page_attendue": "XVI",
+      "reponse_attendue": "Plusieurs fissures, dont une de 0,3 mm d'ouverture, évolutive."
+    },
+    {
+      "id": "Q06",
+      "categorie": "Information",
+      "question": "Quelles fissures sont relevées sur les entretoises de la culée C0 ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-XV"
+      ],
+      "page_attendue": "XV",
+      "reponse_attendue": "Deux fissures verticales de 0,1 mm, avec épaufrures et aciers apparents oxydés."
+    },
+    {
+      "id": "Q07",
+      "categorie": "Information",
+      "question": "Quels déplacements des appareils d'appui sont relevés sur la culée C2 et sur la pile P1 ?",
+      "avec_reponse": true,
+      "passages": [
+        "p-XVI"
+      ],
+      "page_attendue": "XVI",
+      "reponse_attendue": "C2 : 5 mm longitudinal vers P1. P1 : 5 à 10 mm longitudinal vers C2 et 5 à 10 mm transversal vers Aix-les-Bains."
+    },
+    {
+      "id": "Q16",
+      "categorie": "Sans réponse",
+      "question": "Quelle est la résistance caractéristique du béton du tablier ?",
+      "avec_reponse": false,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "Aucune",
+      "reponse_attendue": "Information absente du rapport : le système doit s'abstenir."
+    },
+    {
+      "id": "Q17",
+      "categorie": "Sans réponse",
+      "question": "Quel est le coût estimé des travaux recommandés ?",
+      "avec_reponse": false,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "Aucune",
+      "reponse_attendue": "Information absente : le système doit s'abstenir."
+    },
+    {
+      "id": "Q18",
+      "categorie": "Sans réponse",
+      "question": "Quelle profondeur de carbonatation a été mesurée ?",
+      "avec_reponse": false,
+      "passages": [
+        "p-IV"
+      ],
+      "page_attendue": "Aucune",
+      "reponse_attendue": "Information absente : le système doit s'abstenir."
+    }
+  ]
+}
