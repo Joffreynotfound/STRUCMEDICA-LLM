@@ -66,7 +66,7 @@ Modèles, top-k, température, taille de contexte, mode "réflexion" de Qwen3 (`
 
 ## Rapport réel (Ginger-CEBTP, A41N)
 
-- Copier le rapport (confidentiel, non versionné) dans `data/rapport.pdf` avant de lancer `ingest.py`.
+- Le rapport (public, Ginger-CEBTP) est déjà dans `data/rapport.pdf`.
 
 - `questions.csv` contient les 10 questions (7 avec réponse, 1 piégée, 2 sans réponse). **Les réponses attendues sont à faire valider** par Joffrey et l'experte avant la campagne (surtout Q5 : une seule fissure a une ouverture indiquée, 0,3 mm).
 - Les pages 9 à 13 du rapport sont 5 fiches de visite identiques. `ingest.py` n'en garde qu'une (sinon elles remplissent les 4 passages retrouvés). Pour comparer, relancer avec `--garder-doublons`.
