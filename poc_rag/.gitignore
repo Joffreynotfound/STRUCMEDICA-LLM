@@ -1,0 +1,5 @@
+data/*.pdf
+data/chunks.json
+data/index.npz
+journal.csv
+__pycache__/

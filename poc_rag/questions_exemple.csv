@@ -1,0 +1,5 @@
+id;question;reponse_attendue;pages_sources;type
+Q1;Quelle est la longueur du mur ?;42 m;1;avec_reponse
+Q2;Quelle est l'ouverture de la fissure F2 ?;0,6 mm;2;avec_reponse
+Q3;Quelle injection est recommandée pour F2 ?;Une injection de résine;3;avec_reponse
+Q4;Quel est le coefficient de sécurité au glissement du mur ?;Information absente du rapport;;sans_reponse

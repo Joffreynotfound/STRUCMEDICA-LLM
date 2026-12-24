@@ -1,0 +1,11 @@
+﻿id;question;reponse_attendue;pages_sources;type
+Q1;Quel est le type d'ouvrage et en quelle année a-t-il été construit ?;Dalle nervurée à voussoirs préfabriqués, construit en 1976;4;avec_reponse
+Q2;Quelle est la longueur de l'ouvrage et combien de travées compte-t-il ?;50,95 m (23,02 m + 27,93 m), soit 2 travées;4;avec_reponse
+Q3;Quelle note IQOA a été attribuée lors de cette inspection et quelle était la précédente ?;2E-S (écrite 2ES en page de garde), la précédente était 2;1,4,8;avec_reponse
+Q4;À quelles dates l'intrados et l'extrados ont-ils été inspectés ?;Intrados : 5 et 8 août 2014 et 24 septembre 2014, extrados : 17 novembre 2014;4;avec_reponse
+Q5;Quelle est l'ouverture des fissures relevées en tête des fûts de la pile P1 ?;Une seule ouverture est donnée : 0,3 mm pour une fissure sur le dessus des fûts (plusieurs fissures relevées, les autres ouvertures ne sont pas précisées);16;avec_reponse
+Q6;Quel est l'avis général sur l'état de l'ouvrage et que montre le nivellement ?;État moyen, fonctionnement acceptable mais à surveiller, ouvrage stable avec des mouvements de 1 à 3 mm;8;avec_reponse
+Q7;Quelles sont les dimensions des appareils d'appui de la pile P1 ?;400 mm x 400 mm x 30 mm (néoprène fretté);16;avec_reponse
+Q8;Quel est le coût estimé des travaux de réparation de l'ouvrage ?;Information absente du rapport;;sans_reponse
+Q9;Quelle est la résistance en compression du béton de l'ouvrage, en MPa ?;Information absente du rapport;;sans_reponse
+Q10;Quelle est l'ouverture des fissures relevées en tête des fûts de la pile P2 ?;Il n'y a pas de pile P2 : l'ouvrage n'a que la pile P1 et 2 travées (question piégée);;piegee
